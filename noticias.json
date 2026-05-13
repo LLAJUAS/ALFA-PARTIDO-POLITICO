@@ -1,0 +1,38 @@
+
+[ 
+    {
+        "id": 1,
+        "categoria": "Actividad",
+        "imagen": "recursos/reunioncolegas2.webp",
+        "fecha": "17 de abril, 2026",
+        "titulo": "Encuentro con profesionales del derecho en La Paz",
+        "descripcion": "ALFA fortalece el diálogo directo para construir propuestas reales y participativas que transformen la gestión de los recursos.",
+        "tipoEnlace": "popup",
+        "contenidoLargo": "<p>En una jornada extensa de diálogo, profesionales del derecho de diversas áreas se congregaron en La Paz para discutir las reformas necesarias en el ICALP. Se recogieron más de 10 propuestas directas de los participantes que serán evaluadas e incorporadas al plan maestro de ALFA.</p><br><p>Agradecemos la participación y el compromiso de todos por un colegio más fuerte y transparente.</p>",
+        "imagenes": [
+            "recursos/reunioncolegas2.webp",
+            "recursos/alianza1.webp",
+            "recursos/alianza2.webp",
+            "recursos/alianza3.webp",
+            "recursos/alianza4.webp",
+            "recursos/alianza5.webp",
+            "recursos/alianza6.webp"
+        ]
+    },
+    {
+    "id": 2,
+    "categoria": "Actividad",
+    "imagen": "recursos/REU1.JPG",
+    "fecha": "5 de mayo, 2026",
+    "titulo": "Nuevas alianzas fortalecen el compromiso por el Colegio de Abogados",
+    "descripcion": "ALFA continúa consolidando alianzas estratégicas con más profesionales del derecho, sumando esfuerzos para impulsar un cambio real y transparente en el Colegio.",
+    "tipoEnlace": "popup",
+    "contenidoLargo": "<p>En un importante encuentro realizado este 5 de mayo, el equipo de ALFA logró consolidar nuevas alianzas con destacados abogados comprometidos con la transformación del Colegio de Abogados de La Paz.</p><br><p>Durante la jornada, se reafirmó el objetivo de trabajar de manera conjunta para construir una gestión más inclusiva, transparente y orientada a las verdaderas necesidades del gremio. Cada nuevo apoyo representa un paso firme hacia el fortalecimiento institucional.</p><br><p>Agradecemos a todos los colegas que se suman a esta iniciativa.</p>",
+    "imagenes": [
+        "recursos/ALFAREU1.JPG",
+        "recursos/REU1.JPG"
+    ]
+}
+   
+       
+]

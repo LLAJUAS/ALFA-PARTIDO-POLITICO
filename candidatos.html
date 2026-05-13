@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA - Candidatos</title>
+    <link rel="icon" href="recursos/logoalfablanco.png" type="image/png">
+    <link rel="stylesheet" href="css/navbar.css?v=1.0.1">
+    <link rel="stylesheet" href="css/candidatos.css?v=1.0.1">
+</head>
+
+<body>
+
+    <!-- Overlay oscuro al abrir el drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- DRAWER lateral derecho (móvil) -->
+    <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú">
+            <img src="recursos/EQUIS.svg" alt="Cerrar" />
+        </button>
+        <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="propuestas.html">Propuestas</a></li>
+            <li><a href="candidatos.html">Candidatos</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="recursos/logoalfablanco.png" alt="ALFA logo" /></a>
+            </div>
+            <div class="nav-pill">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="propuestas.html">Propuestas</a></li>
+                    <li><a href="candidatos.html" class="active">Candidatos</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+            <div class="pill-redes-wrapper">
+                <button class="pill-redes" id="redesToggle" aria-expanded="false" aria-haspopup="true">
+                    Redes Sociales
+                    <img src="recursos/flechaabajo.svg" alt="" class="pill-redes-arrow" />
+                </button>
+                <div class="redes-dropdown" id="redesDropdown">
+                    <a href="https://www.facebook.com/profile.php?id=100092294994567" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                        Facebook
+                    </a>
+                    <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                        </svg>
+                        TikTok
+                    </a>
+                </div>
+            </div>
+            <button class="hamburger" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <img src="recursos/hamburguesamenu.svg" alt="Menú" />
+            </button>
+        </nav>
+    </header>
+
+    <!-- REDES SOCIALES FLOTANTE -->
+    <div class="fab-wrapper">
+        <ul class="fab-social">
+            <li class="icon-content">
+                <a class="link" data-social="facebook" aria-label="Facebook"
+                    href="https://www.facebook.com/profile.php?id=100092294994567">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                </a>
+                <div class="tooltip">Facebook</div>
+            </li>
+            <li class="icon-content">
+                <a class="link" data-social="tiktok" aria-label="TikTok"
+                    href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                    </svg>
+                </a>
+                <div class="tooltip">TikTok</div>
+            </li>
+        </ul>
+        <button class="fab-btn" id="fabBtn" aria-label="Redes sociales" aria-expanded="false">
+            <img src="recursos/puntos3.svg" alt="Redes" class="fab-icon" />
+        </button>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO INTRO (Estilo Nosotros)
+    ══════════════════════════════════════════════════════ -->
+    <section class="header-candidatos">
+        <div class="overlay"></div>
+        <div class="header-content">
+            <h1>Candidatos</h1>
+            <div class="hero-divider"></div>
+            <nav class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span class="separator">○</span>
+                <span class="current">Candidatos</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         PRESIDENTE — SCROLL VERTICAL NORMAL (SIN HORIZONTAL)
+    ══════════════════════════════════════════════════════ -->
+    <section class="presidente-section">
+        <div class="presidente-section__header">
+            <span class="section-eyebrow">Candidato a la Presidencia del ICALP</span>
+            <h2 class="section-title">Conoce al <span>Presidente</span></h2>
+        </div>
+
+        <div class="v-scroll-container">
+            <!-- ── SLIDE 1: Retrato + presentación ── -->
+            <div class="slide-card slide-card--portrait">
+                <div class="slide-img-wrap">
+                    <img src="recursos/hector1.jpeg"
+                        onerror="this.style.background='#023340';this.style.minWidth='280px';this.removeAttribute('src')"
+                        alt="Hector Durán" />
+                    <div class="slide-img-bg-accent"></div>
+                </div>
+                <div class="slide-info">
+                    <p class="slide-role">Candidato a la Presidencia</p>
+                    <h2 class="slide-name">Hector<br><span>Durán</span></h2>
+                    <p class="slide-bio">
+                        Abogado comprometido con la renovación institucional y el fortalecimiento del ejercicio
+                        profesional. Con una visión clara de cambio, encabeza la propuesta de ALFA para construir un ICALP
+                        más transparente, participativo y orientado a las necesidades reales de los colegiados.
+                    </p>
+                    <div class="slide-tags">
+                        <span class="slide-tag">Liderazgo</span>
+                        <span class="slide-tag">Gestión Institucional</span>
+                        <span class="slide-tag">Transparencia</span>
+                        <span class="slide-tag">ALFA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SLIDE 2: Stat impacto ── -->
+            <div class="slide-card slide-card--stat">
+                <div class="slide-card-bg">
+                    <img src="recursos/476443955_541693028917192_6694526846797483434_n.jpg" alt="" class="bg-img" />
+                    <div class="bg-overlay"></div>
+                </div>
+                <div class="slide-stat-content">
+                    <div class="slide-stat-number-wrapper">
+                        <div class="slide-stat-number">12</div>
+                        <div class="slide-stat-unit">AÑOS</div>
+                    </div>
+                    <p class="slide-stat-label">
+                        De trayectoria profesional y participación en el ámbito jurídico,
+                        aportando propuestas orientadas al fortalecimiento institucional
+                    </p>
+                </div>
+                <div class="slide-floating-imgs">
+                    <img src="recursos/DSC_0269.jpg" alt="" class="float-img float-img--1" />
+                    <img src="recursos/Reunion-11.jpg" alt="" class="float-img float-img--2" />
+                </div>
+            </div>
+
+            <!-- ── SLIDE 3: Cita ── -->
+            <div class="slide-card slide-card--stat slide-card--quote">
+                <div class="slide-card-bg">
+                    <img src="recursos/DSC_0996.jpg" alt="" class="bg-img" />
+                    <div class="bg-overlay"></div>
+                </div>
+                <div class="slide-quote-content">
+                    <p class="slide-quote">
+                        El cambio que el ICALP necesita se construye con compromiso, transparencia y una visión
+                        orientada al servicio de todos los colegiados.
+                    </p>
+                    <p class="slide-quote-author">— Hector Durán</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         DIVIDER
+    ══════════════════════════════════════════════════════ -->
+    <div class="section-divider"></div>
+
+    <!-- ══════════════════════════════════════════════════════
+         VICEPRESIDENTE — Scroll normal
+    ══════════════════════════════════════════════════════ -->
+    <section class="vice-section">
+        <div class="vice-section__header">
+            <span class="section-eyebrow">Candidato a la Vicepresidencia del ICALP</span>
+            <h2 class="section-title">Conoce al <span>Vice</span></h2>
+        </div>
+
+        <div class="vice-card">
+            <!-- Imagen -->
+            <div class="vice-img-col">
+                <div class="vice-img-frame">
+                    <img src="recursos/alfa-17.jpg"
+                        onerror="this.style.background='#023340';this.removeAttribute('src')" alt="Óscar Chuquimia" />
+                    <span class="vice-img-badge">Vicepresidencia ALFA</span>
+                </div>
+                <div class="vice-img-accent"></div>
+            </div>
+
+            <!-- Info -->
+            <div class="vice-info-col">
+                <p class="vice-role">Candidato a la Vicepresidencia</p>
+                <h2 class="vice-name">Óscar<br><span>Chuquimia</span></h2>
+                <p class="vice-bio">
+                    Profesional del derecho comprometido con la construcción de una institución más inclusiva y
+                    representativa.
+                    Aporta a la propuesta de ALFA una visión basada en el diálogo, la participación y el fortalecimiento
+                    del ejercicio profesional,
+                    convencido de que el cambio se logra escuchando a todos los colegiados.
+                </p>
+                <div class="vice-quote-block">
+                    <p>
+                        "El verdadero liderazgo se construye escuchando, representando
+                        y trabajando por el bienestar de toda la comunidad jurídica."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="recursos/logoalfablanco.png" alt="ALFA Logo" />
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=100092294994567" target="_blank"
+                    rel="noopener">Facebook</a>
+                <span class="footer-divider"></span>
+                <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" target="_blank"
+                    rel="noopener">TikTok</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Partido ALFA. Siempre Juntos, Siempre ALFA.</p>
+        </div>
+    </footer>
+
+    <script src="js/navbar.js?v=1.0.1"></script>
+
+    <!-- GSAP + ScrollTrigger CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script src="js/candidatos.js?v=1.0.1"></script>
+</body>
+
+</html>

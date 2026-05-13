@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA - Propuestas</title>
+    <link rel="icon" href="recursos/logoalfablanco.png" type="image/png">
+    <link rel="stylesheet" href="css/navbar.css?v=1.0.1">
+    <link rel="stylesheet" href="css/propuestas.css?v=1.0.1">
+</head>
+<body>
+    <!-- Overlay oscuro al abrir el drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- DRAWER lateral derecho (móvil) -->
+    <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú">
+            <img src="recursos/EQUIS.svg" alt="Cerrar" />
+        </button>
+        <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="propuestas.html">Propuestas</a></li>
+              <li><a href="candidatos.html">Candidatos</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <nav class="nav-container">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="index.html"><img src="recursos/logoalfablanco.png" alt="ALFA logo" /></a>
+            </div>
+
+            <!-- PÍLDORA CENTRAL (desktop) -->
+            <div class="nav-pill">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="propuestas.html">Propuestas</a></li>
+                    <li><a href="candidatos.html">Candidatos</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+
+            <!-- PÍLDORA REDES (desktop) -->
+            <div class="pill-redes-wrapper">
+                <button class="pill-redes" id="redesToggle" aria-expanded="false" aria-haspopup="true">
+                    Redes Sociales
+                    <img src="recursos/flechaabajo.svg" alt="" class="pill-redes-arrow" />
+                </button>
+                <div class="redes-dropdown" id="redesDropdown">
+                    <a href="https://www.facebook.com/profile.php?id=100092294994567" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                        Facebook
+                    </a>
+                    
+                    <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                        </svg>
+                        TikTok
+                    </a>
+                </div>
+            </div>
+
+            <!-- HAMBURGER (móvil) -->
+            <button class="hamburger" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <img src="recursos/hamburguesamenu.svg" alt="Menú" />
+            </button>
+
+        </nav>
+    </header>
+
+    <!--REDES SOCIALES ESTATICO-->
+    <!-- BOTÓN FLOTANTE REDES -->
+    <div class="fab-wrapper">
+
+        <!-- Iconos que aparecen -->
+        <ul class="fab-social">
+            <li class="icon-content">
+                <a class="link" data-social="facebook" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=100092294994567">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                </a>
+                <div class="tooltip">Facebook</div>
+            </li>
+           
+            <li class="icon-content">
+                <a class="link" data-social="tiktok" aria-label="TikTok" href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                    </svg>
+                </a>
+                <div class="tooltip">TikTok</div>
+            </li>
+        </ul>
+
+        <!-- Botón disparador -->
+        <button class="fab-btn" id="fabBtn" aria-label="Redes sociales" aria-expanded="false">
+            <img src="recursos/puntos3.svg" alt="Redes" class="fab-icon" />
+        </button>
+
+    </div>
+
+
+    <!-- HERO PROPUESTAS -->
+    <div class="header-propuestas">
+        <div class="overlay"></div>
+        <div class="header-propuestas-content reveal">
+            <h1>Propuestas</h1>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span class="separator">○</span>
+                <span class="current">Propuestas</span>
+            </nav>
+            <div class="hero-divider"></div>
+        </div>
+    </div>
+
+    <!-- INTRODUCCIÓN -->
+    <section class="seccion-wrap">
+        <div class="seccion reveal">
+            <h2>Compromisos de Gestión</h2>
+            <div class="seccion-divider"></div>
+            <p>
+                Trabajamos con visión, transparencia y responsabilidad para transformar nuestro colegio. Nuestras propuestas están diseñadas para brindar soluciones reales, modernas y efectivas que impulsen el crecimiento y bienestar de todos los profesionales jurídicos.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROPUESTAS INTERACTIVAS (GRID DE CARTAS) -->
+    <section class="seccion-wrap-gris" id="propuestas-grid-section">
+        <div class="seccion reveal">
+            <div class="propuestas-grid">
+
+                <!-- Propuesta 1 -->
+                <div class="prop-card reveal">
+                    <div class="prop-img">
+                        <img src="recursos/mausoleo.jpg" alt="Mausoleos Institucionales">
+                        <div class="prop-overlay-grad"></div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-landmark"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+                        </div>
+                        <h3>MAUSOLEOS INSTITUCIONALES</h3>
+                        <p class="prop-text">
+                            Aseguramos un espacio digno y permanente para nuestros colegiados, reafirmando nuestro compromiso institucional más allá del ejercicio profesional y brindando tranquilidad a las familias.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Propuesta 2 -->
+                <div class="prop-card reveal">
+                    <div class="prop-img">
+                        <img src="recursos/criterio.jpg" alt="Criterio Jurídico">
+                        <div class="prop-overlay-grad"></div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+                        </div>
+                        <h3>CRITERIO JURÍDICO</h3>
+                        <p class="prop-text">
+                            Impulsamos la construcción de una jurisprudencia sólida, promoviendo espacios de debate, análisis profundo y un criterio jurídico unificado que enaltezca la profesión.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Propuesta 3 -->
+                <div class="prop-card reveal">
+                    <div class="prop-img">
+                        <img src="recursos/digitali.jpg" alt="Digitalización Total">
+                        <div class="prop-overlay-grad"></div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                        </div>
+                        <h3>DIGITALIZACIÓN TOTAL DEL ICALP</h3>
+                        <p class="prop-text">
+                            Modernizamos nuestras plataformas para garantizar trámites rápidos, transparentes y accesibles desde cualquier lugar. La era digital al servicio del colegiado.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Propuesta 4 -->
+                <div class="prop-card reveal">
+                    <div class="prop-img">
+                        <img src="recursos/condonacion.jpg" alt="Condonación de Deudas">
+                        <div class="prop-overlay-grad"></div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3-6 6"/><path d="m21 14-4.5 4.5a2 2 0 0 1-2.83 0l-2.07-2.07M5.05 13.96l-.9.9a1 1 0 1 0 3 3l.88-.88M3 21l6-6"/></svg>
+                        </div>
+                        <h3>CONDONACIÓN DE DEUDAS HASTA 2024</h3>
+                        <p class="prop-text">
+                            Implementaremos políticas de alivio económico justas, promoviendo la regularización de nuestros profesionales a través de la condonación responsable de aportes en mora.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Propuesta 5 -->
+                <div class="prop-card reveal">
+                    <div class="prop-img">
+                        <img src="recursos/certificados.jpg" alt="Certificación de Calidad">
+                        <div class="prop-overlay-grad"></div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                        </div>
+                        <h3>CERTIFICACIÓN DE CALIDAD PROFESIONAL</h3>
+                        <p class="prop-text">
+                            Elevaremos el estándar del servicio mediante certificaciones avaladas, reconociendo el mérito, la ética y la trayectoria de nuestros afiliados ante la sociedad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Propuesta 6 -->
+                <div class="prop-card reveal">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800" alt="Escuela Jurídica">
+                        <div class="prop-overlay-grad"></div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap"><path d="M21.42 10.922a2 2 0 0 1-.01 2.833l-7.1 7.1a2 2 0 0 1-2.82.01l-7.1-7.1a2 2 0 0 1-.01-2.82l7.1-7.1a2 2 0 0 1 2.82-.01z"/><path d="M22 10v6"/><path d="M10 22v-6.57"/></svg>
+                        </div>
+                        <h3>ESCUELA JURÍDICA Y CAPACITACIÓN</h3>
+                        <p class="prop-text">
+                            Creación de la Escuela Jurídica ALFA para promover la formación y capacitación constante. Talleres, seminarios y diplomados adaptados a la vanguardia del derecho.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="seccion-wrap">
+        <div class="cta-container reveal">
+            <div class="cta-content">
+                <h2>El futuro lo construimos juntos</h2>
+                <p>Nuestras propuestas nacen de escuchar las verdaderas necesidades de nuestros colegas. Súmate a la transformación y trabajemos unidos por un ICALP de excelencia, íntegro y moderno.</p>
+                <div class="cta-actions">
+                    <a href="nosotros.html" class="btn-uiverse">
+                        <i class="animation"></i>
+                        <span>Conócenos Más</span>
+                        <i class="animation"></i>
+                    </a>
+                    <a href="noticias.html" class="btn-secondary"><span>Ver Noticias</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="recursos/logoalfablanco.png" alt="ALFA Logo" />
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=100092294994567" target="_blank" rel="noopener">Facebook</a>
+                <span class="footer-divider"></span>
+                <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Partido ALFA. Siempre Juntos, Siempre ALFA.</p>
+        </div>
+    </footer>
+
+    <script src="js/navbar.js?v=1.0.1"></script>
+    <script src="js/propuestas.js?v=1.0.1"></script>
+</body>
+</html>

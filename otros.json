@@ -1,0 +1,50 @@
+ {
+        "id": 2,
+        "categoria": "Compromiso",
+        "imagen": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=80",
+        "fecha": "28 de marzo, 2026",
+        "titulo": "Compromiso por la transparencia y la ética profesional",
+        "descripcion": "Promovemos una gestión basada en valores, responsabilidad y servicio a la comunidad jurídica, defendiendo siempre los intereses del colegiado.",
+        "tipoEnlace": "url",
+        "url": "https://www.facebook.com/profile.php?id=100092294994567"
+    },
+    {
+        "id": 3,
+        "categoria": "Comunicados",
+        "imagen": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=800&q=80",
+        "fecha": "02 de abril, 2026",
+        "titulo": "Nuevo plan estratégico para la modernización digital",
+        "descripcion": "Anunciamos la integración de nuevas plataformas tecnológicas que permitirán la digitalización del 100% de los trámites. Un cambio necesario.",
+        "tipoEnlace": "popup",
+        "contenidoLargo": "<p>La modernización no espera. Es por ello que anunciamos la implementación de un nuevo sistema de gestión digital que permitirá a los colegiados realizar trámites como emisiones de certificados, pago de cuotas y seguimiento de expedientes directamente desde sus hogares.</p><br><ul><li>Cero filas</li><li>Ahorro en papelería</li><li>Disponibilidad 24/7</li></ul>"
+    },
+    {
+        "id": 4,
+        "categoria": "Actividad",
+        "imagen": "https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?w=800&q=80",
+        "fecha": "05 de abril, 2026",
+        "titulo": "Exitosa jornada de capacitación jurídica empresarial",
+        "descripcion": "Más de 200 profesionales asistieron al seminario gratuito sobre nuevas normativas y estrategias legales para empresas.",
+        "tipoEnlace": "url",
+        "url": "https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc"
+    },
+    {
+        "id": 5,
+        "categoria": "Compromiso",
+        "imagen": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80",
+        "fecha": "08 de abril, 2026",
+        "titulo": "Convenios firmados con universidades para diplomados",
+        "descripcion": "Reforzamos la formación de nuestros colegas mediante acuerdos que facilitan becas y descuentos en estudios de posgrado.",
+        "tipoEnlace": "popup",
+        "contenidoLargo": "<p>En el afán de incentivar el desarrollo profesional y la capacitación constante, ALFA ha gestionado la firma de tres convenios marco con las principales universidades del país. Esto permitirá a todos nuestros afiliados acceder a un descuento del 30% en diplomados y maestrías relacionadas con áreas del derecho corporativo y penal.</p>"
+    },
+    {
+        "id": 6,
+        "categoria": "Comunicados",
+        "imagen": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+        "fecha": "12 de abril, 2026",
+        "titulo": "Reglamento sobre la Condonación de Deudas 2024",
+        "descripcion": "Conoce los detalles y requisitos para poder aplicar a nuestra propuesta de condonación de deudas, en nuestro esfuerzo por apoyar la economía.",
+        "tipoEnlace": "popup",
+        "contenidoLargo": "<p>Entendiendo la compleja situación económica de los últimos años, oficializamos los requisitos para acceder al programa de condonación de multas e intereses por mora.</p><br><p><strong>Requisitos:</strong></p><ul><li>Carnet de Colegiado</li><li>Solicitud escrita a presidencia</li><li>Estar al día hasta 2022 o llegar a un plan de pagos</li></ul><p>Esta medida busca unificar a nuestro gremio sin castigar a quienes tuvieron dificultades económicas.</p>"
+    }

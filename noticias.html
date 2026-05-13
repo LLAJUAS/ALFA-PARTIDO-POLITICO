@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA - Noticias</title>
+    <link rel="icon" href="recursos/logoalfablanco.png" type="image/png">
+    <link rel="stylesheet" href="css/navbar.css?v=1.0.1">
+    <link rel="stylesheet" href="css/noticias.css?v=1.0.1">
+</head>
+<body>
+    <!-- Overlay oscuro al abrir el drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- DRAWER lateral derecho (móvil) -->
+    <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú">
+            <img src="recursos/EQUIS.svg" alt="Cerrar" />
+        </button>
+        <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="propuestas.html">Propuestas</a></li>
+              <li><a href="candidatos.html">Candidatos</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <nav class="nav-container">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="index.html"><img src="recursos/logoalfablanco.png" alt="ALFA logo" /></a>
+            </div>
+
+            <!-- PÍLDORA CENTRAL (desktop) -->
+            <div class="nav-pill">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="propuestas.html">Propuestas</a></li>
+                    <li><a href="candidatos.html">Candidatos</a></li>
+                    <li><a href="noticias.html" class="active">Noticias</a></li>
+                </ul>
+            </div>
+
+            <!-- PÍLDORA REDES (desktop) -->
+            <div class="pill-redes-wrapper">
+                <button class="pill-redes" id="redesToggle" aria-expanded="false" aria-haspopup="true">
+                    Redes Sociales
+                    <img src="recursos/flechaabajo.svg" alt="" class="pill-redes-arrow" />
+                </button>
+                <div class="redes-dropdown" id="redesDropdown">
+                    <a href="https://www.facebook.com/profile.php?id=100092294994567" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                        Facebook
+                    </a>
+                    
+                    <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                        </svg>
+                        TikTok
+                    </a>
+                </div>
+            </div>
+
+            <!-- HAMBURGER (móvil) -->
+            <button class="hamburger" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <img src="recursos/hamburguesamenu.svg" alt="Menú" />
+            </button>
+
+        </nav>
+    </header>
+
+    <!--REDES SOCIALES ESTATICO-->
+    <!-- BOTÓN FLOTANTE REDES -->
+    <div class="fab-wrapper">
+
+        <!-- Iconos que aparecen -->
+        <ul class="fab-social">
+            <li class="icon-content">
+                <a class="link" data-social="facebook" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=100092294994567">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                </a>
+                <div class="tooltip">Facebook</div>
+            </li>
+           
+            <li class="icon-content">
+                <a class="link" data-social="tiktok" aria-label="TikTok" href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                    </svg>
+                </a>
+                <div class="tooltip">TikTok</div>
+            </li>
+        </ul>
+
+        <!-- Botón disparador -->
+        <button class="fab-btn" id="fabBtn" aria-label="Redes sociales" aria-expanded="false">
+            <img src="recursos/puntos3.svg" alt="Redes" class="fab-icon" />
+        </button>
+
+    </div>
+
+    <!-- HERO NOTICIAS -->
+    <div class="header-noticias">
+        <div class="overlay"></div>
+        <div class="header-noticias-content reveal">
+            <h1>Noticias</h1>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span class="separator">○</span>
+                <span class="current">Noticias</span>
+            </nav>
+            <div class="hero-divider"></div>
+        </div>
+    </div>
+
+    <section class="seccion-noticias">
+      
+
+        <div class="noticias-filters reveal">
+            <button class="filter-btn active">Todas</button>
+            <button class="filter-btn">Actividades</button>
+            <button class="filter-btn">Compromiso</button>
+            <button class="filter-btn">Comunicados</button>
+        </div>
+
+        <div class="noticias-grid" id="noticias-grid">
+            <!-- Las tarjetas se cargarán dinámicamente desde javascript -->
+        </div>
+
+        <div class="paginacion reveal" id="paginacion-container">
+            <!-- Paginación dinámica -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="recursos/logoalfablanco.png" alt="ALFA Logo" />
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=100092294994567" target="_blank" rel="noopener">Facebook</a>
+                <span class="footer-divider"></span>
+                <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Partido ALFA. Siempre Juntos, Siempre ALFA.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL POPUP -->
+    <div id="newsModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <div class="modal-header" id="modalHeader">
+                <div class="modal-header-text">
+                    <h2 id="modalTitle">Título de la noticia</h2>
+                    <span class="modal-fecha" id="modalDate">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        <span id="modalDateText">Fecha</span>
+                    </span>
+                </div>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Contenido extendido aquí -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/navbar.js?v=1.0.1"></script>
+    <script src="js/noticias.js?v=1.0.1"></script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA - Nosotros</title>
+     <link rel="icon" href="recursos/logoalfablanco.png" type="image/png">
+       <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/navbar.css?v=1.0.1">
+    <link rel="stylesheet" href="css/nosotros.css?v=1.0.1">
+</head>
+<body>
+     <!-- Overlay oscuro al abrir el drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- DRAWER lateral derecho (móvil) -->
+    <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú">
+            <img src="recursos/EQUIS.svg" alt="Cerrar" />
+        </button>
+        <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="propuestas.html">Propuestas</a></li>
+              <li><a href="candidatos.html">Candidatos</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <nav class="nav-container">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="index.html"><img src="recursos/logoalfablanco.png" alt="ALFA logo" /></a>
+            </div>
+
+            <!-- PÍLDORA CENTRAL (desktop) -->
+            <div class="nav-pill">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="propuestas.html">Propuestas</a></li>
+                    <li><a href="candidatos.html">Candidatos</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+
+            <!-- PÍLDORA REDES (desktop) -->
+            <div class="pill-redes-wrapper">
+                <button class="pill-redes" id="redesToggle" aria-expanded="false" aria-haspopup="true">
+                    Redes Sociales
+                    <img src="recursos/flechaabajo.svg" alt="" class="pill-redes-arrow" />
+                </button>
+                <div class="redes-dropdown" id="redesDropdown">
+                    <a href="https://www.facebook.com/profile.php?id=100092294994567" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                        Facebook
+                    </a>
+                    
+                    <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" class="redes-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                        </svg>
+                        TikTok
+                    </a>
+                </div>
+            </div>
+
+            <!-- HAMBURGER (móvil) -->
+            <button class="hamburger" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <img src="recursos/hamburguesamenu.svg" alt="Menú" />
+            </button>
+
+        </nav>
+    </header>
+
+    <!--REDES SOCIALES ESTATICO-->
+    <!-- BOTÓN FLOTANTE REDES -->
+    <div class="fab-wrapper">
+
+        <!-- Iconos que aparecen -->
+        <ul class="fab-social">
+            <li class="icon-content">
+                <a class="link" data-social="facebook" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=100092294994567">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                </a>
+                <div class="tooltip">Facebook</div>
+            </li>
+           
+            <li class="icon-content">
+                <a class="link" data-social="tiktok" aria-label="TikTok" href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                    </svg>
+                </a>
+                <div class="tooltip">TikTok</div>
+            </li>
+        </ul>
+
+        <!-- Botón disparador -->
+        <button class="fab-btn" id="fabBtn" aria-label="Redes sociales" aria-expanded="false">
+            <img src="recursos/puntos3.svg" alt="Redes" class="fab-icon" />
+        </button>
+
+    </div>
+
+
+<!-- HERO -->
+<div class="header-nosotros">
+  <div class="overlay"></div>
+  <div class="header-nosotros-content">
+    <h1>Nosotros</h1>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Inicio</a>
+      <span class="separator">○</span>
+      <span class="current">Nosotros</span>
+    </nav>
+    <div class="hero-divider"></div>
+  </div>
+</div>
+<!-- LLAMADO A LA ACCIÓN (CTA) -->
+<section class="cta-nosotros reveal">
+
+  <!-- Mosaico de fondo -->
+  <div class="cta-bg-grid">
+    <img src="recursos/FIESTA-48.webp" alt="" />
+    <img src="recursos/480360404_547303391689489_601587639568939502_n.webp" alt="" />
+    <img src="recursos/DSC_0269.webp" alt="" />
+    <img src="recursos/DSC_0996.webp" alt="" />
+  </div>
+
+  <!-- Overlay oscuro -->
+  <div class="cta-overlay"></div>
+
+  <!-- Línea dorada superior -->
+  <div class="cta-accent-line"></div>
+
+  <!-- Fotos flotantes a los lados -->
+  <div class="floating-photos">
+    <div class="photo-float">
+      <img src="recursos/FIESTA-48.webp" alt="Candidato" />
+    </div>
+    <div class="photo-float">
+      <img src="recursos/Reunion-11.webp" alt="Candidata" />
+    </div>
+    
+   
+  </div>
+
+  <!-- Contenido central -->
+  <div class="cta-nosotros-content">
+
+   
+    
+    <!-- Botones -->
+    <div class="cta-nosotros-actions">
+      <a href="candidatos.html" class="btn-uiverse">
+        <i class="animation"></i>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="8" cy="5" r="3"/>
+          <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+        </svg>
+        Conoce a los candidatos
+        <i class="animation"></i>
+      </a>
+      <a href="propuestas.html" class="btn-outline">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="2" width="12" height="12" rx="2"/>
+          <path d="M5 6h6M5 9h4"/>
+        </svg>
+        Ver propuestas
+      </a>
+    </div>
+
+  </div>
+</section>
+<!-- QUIÉNES SOMOS -->
+<div class="seccion-wrap" id="quienes">
+  <div class="seccion reveal">
+    <div class="quienes-somos-grid">
+
+      <div class="quienes-somos-text">
+        <h2>¿Quiénes somos?</h2>
+        <div class="seccion-divider-left"></div>
+
+        <p>
+          ALFA es un movimiento conformado por profesionales del derecho que comparten el compromiso
+          de construir una representación más cercana, participativa y transparente dentro del ICALP.
+          Nacemos con la convicción de impulsar un cambio positivo en beneficio de todo el gremio jurídico.
+        </p>
+
+      </div>
+
+      <div class="quienes-somos-image">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=1000" alt="Equipo ALFA">
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- FUNDAMENTOS -->
+<div class="seccion-wrap">
+  <div class="seccion reveal">
+    <h2>Nuestros Fundamentos</h2>
+    <div class="seccion-divider"></div>
+
+    <div class="carousel-wrap">
+      <div class="slides" id="slides">
+
+        <!-- FUNDAMENTO 1 -->
+        <div class="slide">
+          <img src="recursos/FIESTA-45.webp" alt="Representación Real">
+          <div class="slide-caption">
+            <h3>Representación Real</h3>
+            <p>
+              Buscamos construir una representación auténtica de los profesionales jurídicos, escuchando sus necesidades
+              y llevando su voz como eje central de nuestra propuesta.
+            </p>
+          </div>
+        </div>
+
+        <!-- FUNDAMENTO 2 -->
+        <div class="slide">
+          <img src="recursos/trans.webp" alt="Compromiso con la Transparencia">
+          <div class="slide-caption">
+            <h3>Compromiso con la Transparencia</h3>
+            <p>
+              Proponemos una gestión clara, responsable y abierta, basada en la confianza y en el manejo honesto
+              de los recursos institucionales.
+            </p>
+          </div>
+        </div>
+
+        <!-- FUNDAMENTO 3 -->
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=900" alt="Proyección de Modernización">
+          <div class="slide-caption">
+            <h3>Proyección de Modernización</h3>
+            <p>
+              Planteamos impulsar la modernización del ICALP mediante herramientas tecnológicas y procesos innovadores
+              que mejoren la experiencia de los colegiados.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CONTROLES -->
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="prev">&#8592;</button>
+      <div class="carousel-dots" id="dots"></div>
+      <button class="carousel-btn" id="next">&#8594;</button>
+    </div>
+
+  </div>
+</div>
+<!-- MISIÓN VISIÓN VALORES -->
+<div class="seccion-wrap-gris">
+  <div class="seccion reveal">
+    <div class="cards-modern">
+      <div class="card-modern reveal">
+        <div class="card-icon">
+          <img src="recursos/logoalfablanco.png" alt="Misión" style="width: 40px;">
+        </div>
+        <h3>Misión</h3>
+        <p>Representar y fortalecer a los profesionales jurídicos mediante una gestión transparente, eficiente e innovadora.</p>
+      </div>
+      <div class="card-modern reveal">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Visión</h3>
+        <p>Ser un referente institucional moderno que impulse el desarrollo profesional y ético del sector jurídico boliviano.</p>
+      </div>
+      <div class="card-modern reveal">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <h3>Valores</h3>
+        <ul class="valores-list">
+          <li><span>Transparencia</span></li>
+          <li><span>Compromiso</span></li>
+          <li><span>Unidad</span></li>
+          <li><span>Innovación</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NUESTROS PILARES -->
+<div class="seccion-wrap">
+  <div class="seccion reveal">
+    <div class="pilares-header">
+      <h2>Nuestros Pilares</h2>
+      <div class="seccion-divider"></div>
+      <p>Nuestra propuesta se sustenta en tres pilares fundamentales orientados a fortalecer el ejercicio profesional y la institucionalidad.</p>
+    </div>
+
+    <div class="pilares-grid">
+
+      <!-- PILAR 1 -->
+      <div class="pilar-item">
+        <div class="pilar-img">
+          <img src="recursos/representacion activa.png" alt="Representación">
+        </div>
+        <div class="pilar-content">
+          <h4>Representación Activa</h4>
+          <p>
+            Proponemos una representación cercana y participativa que recoja las verdaderas necesidades
+            de los profesionales jurídicos.
+          </p>
+        </div>
+      </div>
+
+      <!-- PILAR 2 -->
+      <div class="pilar-item">
+        <div class="pilar-img">
+          <img src="recursos/cole.png" alt="Transparencia">
+        </div>
+        <div class="pilar-content">
+          <h4>Transparencia Institucional</h4>
+          <p>
+            Planteamos una gestión basada en la claridad, la rendición de cuentas y el uso responsable
+            de los recursos institucionales.
+          </p>
+        </div>
+      </div>
+
+      <!-- PILAR 3 -->
+      <div class="pilar-item">
+        <div class="pilar-img">
+          <img src="recursos/inno.jpeg" alt="Modernización">
+        </div>
+        <div class="pilar-content">
+          <h4>Innovación y Desarrollo</h4>
+          <p>
+            Buscamos impulsar la modernización del ICALP mediante herramientas digitales y nuevas
+            oportunidades para el crecimiento profesional.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+    <footer class="main-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <img src="recursos/logoalfablanco.png" alt="ALFA Logo" />
+    </div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/profile.php?id=100092294994567" target="_blank" rel="noopener">Facebook</a>
+      <span class="footer-divider"></span>
+      <a href="https://www.tiktok.com/@alfa_derecho?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Partido ALFA. Siempre Juntos, Siempre ALFA.</p>
+  </div>
+</footer>
+
+    <script src="js/navbar.js?v=1.0.1"></script>
+    <script src="js/nosotros.js?v=1.0.1"></script>
+    
+</body>
+</html>
